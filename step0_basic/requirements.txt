@@ -1,0 +1,7 @@
+langchain>=1.0
+langchain-openai>=1.0
+langgraph>=1.0
+langchain-text-splitters>=1.0
+streamlit>=1.45
+pandas
+python-dotenv
